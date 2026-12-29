@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="920" viewBox="0 0 700 920" font-family="sans-serif">
+<rect width="700" height="920" fill="#fdfdf8"/>
+<text x="30" y="42" font-size="25" font-weight="bold">Three-homelands dress (5T / 110 cm, age 4)</text>
+<text x="30" y="68" font-size="15">Motif placement (front view, schematic - not a sewing pattern)</text>
+<path d="M250 130 L150 200 L195 270 L235 240 L235 360 L140 800 L560 800 L465 360 L465 240 L505 270 L550 200 L450 130 Q350 175 250 130 Z" fill="#f4ead8" stroke="#555555" stroke-width="2.5"/>
+<path d="M235 360 L465 360" stroke="#555555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="350" y="352" font-size="13" text-anchor="middle">waist</text>
+<rect x="250" y="470" width="200" height="115" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="523.5" font-size="14.0" font-weight="bold" text-anchor="middle">combined spray on apron</text>
+<text x="350.0" y="543.5" font-size="12" text-anchor="middle">8.2 x 6.7 cm at 14ct</text>
+<rect x="215" y="360" width="270" height="42" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="377.0" font-size="14.0" font-weight="bold" text-anchor="middle">guarda sash band (tiled)</text>
+<text x="350.0" y="397.0" font-size="12" text-anchor="middle">band 5.4 cm deep (2x2 blocks), repeat 8.7 cm</text>
+<rect x="150" y="745" width="400" height="42" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="762.0" font-size="14.0" font-weight="bold" text-anchor="middle">guarda hem band, tier 3</text>
+<text x="350.0" y="782.0" font-size="12" text-anchor="middle">band 5.4 cm deep (2x2 blocks), repeat 8.7 cm</text>
+<rect x="275" y="200" width="150" height="50" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="221.0" font-size="7.9" font-weight="bold" text-anchor="middle">fileteado, vest back (optional)</text>
+<text x="350.0" y="241.0" font-size="12" text-anchor="middle">9 x 3 cm (print transfer at 75%)</text>
+<rect x="500" y="415" width="70" height="60" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="535.0" y="441.0" font-size="4.9" font-weight="bold" text-anchor="middle">optional sun, sash end</text>
+<text x="535.0" y="461.0" font-size="12" text-anchor="middle">2.7 x 2.7 cm at 14ct</text>
+<text x="30" y="845" font-size="15">Combined spray on the short apron, guarda sash + tier-3 hem band,</text>
+<text x="30" y="869" font-size="15">fileteado scroll optional on vest back (shown front for reference),</text>
+<text x="30" y="893" font-size="15">optional gold sun on one sash end.</text>
+</svg>

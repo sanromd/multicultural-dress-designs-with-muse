@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="920" viewBox="0 0 700 920" font-family="sans-serif">
+<rect width="700" height="920" fill="#fdfdf8"/>
+<text x="30" y="42" font-size="25" font-weight="bold">Argentina-Mexico dress (5T / 110 cm, age 4)</text>
+<text x="30" y="68" font-size="15">Motif placement (front view, schematic - not a sewing pattern)</text>
+<path d="M250 130 L150 200 L195 270 L235 240 L235 360 L140 800 L560 800 L465 360 L465 240 L505 270 L550 200 L450 130 Q350 175 250 130 Z" fill="#f4ead8" stroke="#555555" stroke-width="2.5"/>
+<path d="M235 360 L465 360" stroke="#555555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="350" y="352" font-size="13" text-anchor="middle">waist</text>
+<rect x="245" y="185" width="210" height="95" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="228.5" font-size="14.0" font-weight="bold" text-anchor="middle">yoke spray</text>
+<text x="350.0" y="248.5" font-size="12" text-anchor="middle">11.4 x 5.3 cm at 14ct</text>
+<rect x="215" y="360" width="270" height="42" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="377.0" font-size="14.0" font-weight="bold" text-anchor="middle">guarda sash band (tiled)</text>
+<text x="350.0" y="397.0" font-size="12" text-anchor="middle">band 5.4 cm deep (2x2 blocks), repeat 8.7 cm</text>
+<rect x="150" y="745" width="400" height="42" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="762.0" font-size="14.0" font-weight="bold" text-anchor="middle">guarda hem band (tiled)</text>
+<text x="350.0" y="782.0" font-size="12" text-anchor="middle">band 5.4 cm deep (2x2 blocks), repeat 8.7 cm</text>
+<rect x="500" y="415" width="70" height="60" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="535.0" y="441.0" font-size="4.9" font-weight="bold" text-anchor="middle">optional sun, sash end</text>
+<text x="535.0" y="461.0" font-size="12" text-anchor="middle">2.7 x 2.7 cm at 14ct</text>
+<text x="30" y="845" font-size="15">Ivory blouse, Oaxaca spray across the yoke (SPEC: 5-flower arc;</text>
+<text x="30" y="869" font-size="15">chart is the central spray - add sleeve-head flowers to taste).</text>
+<text x="30" y="893" font-size="15">Navy guarda sash + hem band; optional gold sun on one sash end.</text>
+</svg>

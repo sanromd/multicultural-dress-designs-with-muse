@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="920" viewBox="0 0 700 920" font-family="sans-serif">
+<rect width="700" height="920" fill="#fdfdf8"/>
+<text x="30" y="42" font-size="25" font-weight="bold">Poland-Mexico dress (5T / 110 cm, age 4)</text>
+<text x="30" y="68" font-size="15">Motif placement (front view, schematic - not a sewing pattern)</text>
+<path d="M250 130 L150 200 L195 270 L235 240 L235 360 L140 800 L560 800 L465 360 L465 240 L505 270 L550 200 L450 130 Q350 175 250 130 Z" fill="#f4ead8" stroke="#555555" stroke-width="2.5"/>
+<path d="M235 360 L465 360" stroke="#555555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="350" y="352" font-size="13" text-anchor="middle">waist</text>
+<rect x="255" y="180" width="190" height="110" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="231.0" font-size="14.0" font-weight="bold" text-anchor="middle">Oaxaca spray on blouse</text>
+<text x="350.0" y="251.0" font-size="12" text-anchor="middle">8.2 x 6.7 cm at 14ct</text>
+<rect x="285" y="300" width="130" height="150" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="371.0" font-size="10.5" font-weight="bold" text-anchor="middle">Polish sprig on vest</text>
+<text x="350.0" y="391.0" font-size="12" text-anchor="middle">6.7 x 7.6 cm at 14ct</text>
+<rect x="310" y="560" width="80" height="95" fill="#b7d3ea" fill-opacity="0.55" stroke="#2f5aa8" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="350.0" y="603.5" font-size="6.2" font-weight="bold" text-anchor="middle">small sprig on apron</text>
+<text x="350.0" y="623.5" font-size="12" text-anchor="middle">3.4 x 4.2 cm at 14ct</text>
+<text x="30" y="845" font-size="15">Oaxaca spray on the blouse, Polish sprig on the vest over it</text>
+<text x="30" y="869" font-size="15">(stagger vertically so both show), small sprig on the apron.</text>
+</svg>

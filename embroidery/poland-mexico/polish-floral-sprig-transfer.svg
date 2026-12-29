@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67.1mm" height="76.2mm" viewBox="0 0 37 42">
+<!-- Print at 100% for true size. Satin-stitch petals/leaves, stem-stitch stems, French-knot centres. Centre marks at mid-width/mid-height. -->
+<rect width="37" height="42" fill="none" stroke="#999999" stroke-width="0.15"/>
+<line x1="18.5" y1="0" x2="18.5" y2="1.6" stroke="#c1272d" stroke-width="0.25"/>
+<line x1="0" y1="21.0" x2="1.6" y2="21.0" stroke="#c1272d" stroke-width="0.25"/>
+<path d="M18 15 L18 39" fill="none" stroke="#222222" stroke-width="0.35"/>
+<path d="M18 33 L10 25" fill="none" stroke="#222222" stroke-width="0.35"/>
+<path d="M18 33 L26 25" fill="none" stroke="#222222" stroke-width="0.35"/>
+<path d="M2 11 L3 31" fill="none" stroke="#222222" stroke-width="0.35"/>
+<path d="M34 11 L33 31" fill="none" stroke="#222222" stroke-width="0.35"/>
+<path d="M5 32 Q11 28.6 17 32 Q11 35.4 5 32 Z" transform="rotate(-30 11 32)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<line x1="5" y1="32" x2="17" y2="32" transform="rotate(-30 11 32)" stroke="#222222" stroke-width="0.2"/>
+<path d="M19 32 Q25 28.6 31 32 Q25 35.4 19 32 Z" transform="rotate(30 25 32)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<line x1="19" y1="32" x2="31" y2="32" transform="rotate(30 25 32)" stroke="#222222" stroke-width="0.2"/>
+<ellipse cx="18.00" cy="4.04" rx="3.36" ry="2.16" transform="rotate(-90 18.00 4.04)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="22.30" cy="6.52" rx="3.36" ry="2.16" transform="rotate(-30 22.30 6.52)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="22.30" cy="11.48" rx="3.36" ry="2.16" transform="rotate(30 22.30 11.48)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="18.00" cy="13.96" rx="3.36" ry="2.16" transform="rotate(90 18.00 13.96)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="13.70" cy="11.48" rx="3.36" ry="2.16" transform="rotate(150 13.70 11.48)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="13.70" cy="6.52" rx="3.36" ry="2.16" transform="rotate(210 13.70 6.52)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<circle cx="18" cy="9" r="2.40" fill="none" stroke="#222222" stroke-width="0.35"/>
+<circle cx="18.00" cy="9.00" r="0.32" fill="#222222"/>
+<circle cx="16.72" cy="9.00" r="0.32" fill="#222222"/>
+<circle cx="19.28" cy="9.00" r="0.32" fill="#222222"/>
+<circle cx="18.00" cy="7.72" r="0.32" fill="#222222"/>
+<circle cx="18.00" cy="10.28" r="0.32" fill="#222222"/>
+<ellipse cx="10.00" cy="17.59" rx="2.31" ry="1.49" transform="rotate(-90 10.00 17.59)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="12.41" cy="18.59" rx="2.31" ry="1.49" transform="rotate(-45 12.41 18.59)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="13.41" cy="21.00" rx="2.31" ry="1.49" transform="rotate(0 13.41 21.00)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="12.41" cy="23.41" rx="2.31" ry="1.49" transform="rotate(45 12.41 23.41)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="10.00" cy="24.41" rx="2.31" ry="1.49" transform="rotate(90 10.00 24.41)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="7.59" cy="23.41" rx="2.31" ry="1.49" transform="rotate(135 7.59 23.41)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="6.59" cy="21.00" rx="2.31" ry="1.49" transform="rotate(180 6.59 21.00)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="7.59" cy="18.59" rx="2.31" ry="1.49" transform="rotate(225 7.59 18.59)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<circle cx="10" cy="21" r="1.65" fill="none" stroke="#222222" stroke-width="0.35"/>
+<circle cx="10.00" cy="21.00" r="0.32" fill="#222222"/>
+<circle cx="9.12" cy="21.00" r="0.32" fill="#222222"/>
+<circle cx="10.88" cy="21.00" r="0.32" fill="#222222"/>
+<circle cx="10.00" cy="20.12" r="0.32" fill="#222222"/>
+<circle cx="10.00" cy="21.88" r="0.32" fill="#222222"/>
+<ellipse cx="26.00" cy="17.59" rx="2.31" ry="1.49" transform="rotate(-90 26.00 17.59)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="28.41" cy="18.59" rx="2.31" ry="1.49" transform="rotate(-45 28.41 18.59)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="29.41" cy="21.00" rx="2.31" ry="1.49" transform="rotate(0 29.41 21.00)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="28.41" cy="23.41" rx="2.31" ry="1.49" transform="rotate(45 28.41 23.41)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="26.00" cy="24.41" rx="2.31" ry="1.49" transform="rotate(90 26.00 24.41)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="23.59" cy="23.41" rx="2.31" ry="1.49" transform="rotate(135 23.59 23.41)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="22.59" cy="21.00" rx="2.31" ry="1.49" transform="rotate(180 22.59 21.00)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<ellipse cx="23.59" cy="18.59" rx="2.31" ry="1.49" transform="rotate(225 23.59 18.59)" fill="none" stroke="#222222" stroke-width="0.35"/>
+<circle cx="26" cy="21" r="1.65" fill="none" stroke="#222222" stroke-width="0.35"/>
+<circle cx="26.00" cy="21.00" r="0.32" fill="#222222"/>
+<circle cx="25.12" cy="21.00" r="0.32" fill="#222222"/>
+<circle cx="26.88" cy="21.00" r="0.32" fill="#222222"/>
+<circle cx="26.00" cy="20.12" r="0.32" fill="#222222"/>
+<circle cx="26.00" cy="21.88" r="0.32" fill="#222222"/>
+</svg>

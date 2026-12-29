@@ -1,0 +1,827 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="730" viewBox="0 0 940 730" font-family="sans-serif">
+<rect width="940" height="730" fill="#fdfdf8"/>
+<text x="30" y="40" font-size="24" font-weight="bold">Guarda pampa geometric band (celeste)</text>
+<text x="30" y="66" font-size="15">Sash and/or skirt hem band; tile the repeat</text>
+<text x="30" y="90" font-size="15">25 x 15 stitches = 4.5 x 2.7 cm on 14ct Aida / 28ct linen over 2. 375 stitches.</text>
+<text x="30" y="112" font-size="15">(5.8 x 3.5 cm on 11ct; 3.5 x 2.1 cm on 18ct.) Chart not to scale.</text>
+<text x="30" y="134" font-size="15" font-weight="bold">Tileable repeat: 24 stitches (4.35 cm at 14ct) per repeat; edge columns identical - overlap the shared column.</text>
+<rect class="stitch" x="46" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="55.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="64" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="73.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="82" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="91.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="100" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="109.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="118" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="127.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="136" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="145.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="154" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="163.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="172" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="181.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="190" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="199.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="208" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="217.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="226" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="235.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="244" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="253.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="262" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="271.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="280" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="289.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="298" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="307.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="316" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="325.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="334" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="343.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="352" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="361.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="370" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="379.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="388" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="397.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="406" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="415.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="424" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="433.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="442" y="152" width="18" height="18" fill="#75aadb"/>
+<text x="451.0" y="166.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="460" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="469.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="478" y="152" width="18" height="18" fill="#1e3a5f"/>
+<text x="487.0" y="166.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="46" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="55.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="64" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="73.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="82" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="91.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="100" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="109.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="118" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="127.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="136" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="145.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="154" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="163.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="172" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="181.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="190" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="199.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="208" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="217.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="226" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="235.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="244" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="253.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="262" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="271.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="280" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="289.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="298" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="307.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="316" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="325.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="334" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="343.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="352" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="361.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="370" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="379.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="388" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="397.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="406" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="415.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="424" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="433.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="442" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="451.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="460" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="469.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="478" y="170" width="18" height="18" fill="#fffef7"/>
+<text x="487.0" y="184.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="46" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="55.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="64" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="73.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="82" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="91.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="100" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="109.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="118" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="127.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="136" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="145.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="154" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="163.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="172" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="181.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="190" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="199.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="208" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="217.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="226" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="235.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="244" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="253.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="262" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="271.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="280" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="289.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="298" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="307.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="316" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="325.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="334" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="343.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="352" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="361.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="370" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="379.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="388" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="397.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="406" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="415.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="424" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="433.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="442" y="188" width="18" height="18" fill="#75aadb"/>
+<text x="451.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="460" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="469.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="478" y="188" width="18" height="18" fill="#fffef7"/>
+<text x="487.0" y="202.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="46" y="206" width="18" height="18" fill="#1e3a5f"/>
+<text x="55.0" y="220.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="64" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="73.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="82" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="91.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="100" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="109.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="118" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="163.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="172" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="217.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="226" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="235.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="244" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="253.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="262" y="206" width="18" height="18" fill="#1e3a5f"/>
+<text x="271.0" y="220.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="280" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="289.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="298" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="307.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="316" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="325.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="334" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="379.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="388" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="433.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="442" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="451.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="460" y="206" width="18" height="18" fill="#b7d3ea"/>
+<text x="469.0" y="220.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="478" y="206" width="18" height="18" fill="#1e3a5f"/>
+<text x="487.0" y="220.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="46" y="224" width="18" height="18" fill="#75aadb"/>
+<text x="55.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="64" y="224" width="18" height="18" fill="#1e3a5f"/>
+<text x="73.0" y="238.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="82" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="91.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="100" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="109.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="118" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="163.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="172" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="217.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="226" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="235.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="244" y="224" width="18" height="18" fill="#1e3a5f"/>
+<text x="253.0" y="238.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="262" y="224" width="18" height="18" fill="#75aadb"/>
+<text x="271.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="280" y="224" width="18" height="18" fill="#1e3a5f"/>
+<text x="289.0" y="238.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="298" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="307.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="316" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="325.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="334" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="379.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="388" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="433.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="442" y="224" width="18" height="18" fill="#b7d3ea"/>
+<text x="451.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="460" y="224" width="18" height="18" fill="#1e3a5f"/>
+<text x="469.0" y="238.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="478" y="224" width="18" height="18" fill="#75aadb"/>
+<text x="487.0" y="238.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="46" y="242" width="18" height="18" fill="#fffef7"/>
+<text x="55.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="64" y="242" width="18" height="18" fill="#75aadb"/>
+<text x="73.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="82" y="242" width="18" height="18" fill="#1e3a5f"/>
+<text x="91.0" y="256.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="100" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="109.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="118" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="163.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="172" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="217.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="226" y="242" width="18" height="18" fill="#1e3a5f"/>
+<text x="235.0" y="256.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="244" y="242" width="18" height="18" fill="#75aadb"/>
+<text x="253.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="262" y="242" width="18" height="18" fill="#fffef7"/>
+<text x="271.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="280" y="242" width="18" height="18" fill="#75aadb"/>
+<text x="289.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="298" y="242" width="18" height="18" fill="#1e3a5f"/>
+<text x="307.0" y="256.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="316" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="325.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="334" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="379.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="388" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="242" width="18" height="18" fill="#b7d3ea"/>
+<text x="433.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="442" y="242" width="18" height="18" fill="#1e3a5f"/>
+<text x="451.0" y="256.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="460" y="242" width="18" height="18" fill="#75aadb"/>
+<text x="469.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="478" y="242" width="18" height="18" fill="#fffef7"/>
+<text x="487.0" y="256.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="46" y="260" width="18" height="18" fill="#f2a900"/>
+<text x="55.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="64" y="260" width="18" height="18" fill="#fffef7"/>
+<text x="73.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="82" y="260" width="18" height="18" fill="#75aadb"/>
+<text x="91.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="100" y="260" width="18" height="18" fill="#1e3a5f"/>
+<text x="109.0" y="274.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="118" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="260" width="18" height="18" fill="#1e3a5f"/>
+<text x="163.0" y="274.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="172" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="260" width="18" height="18" fill="#1e3a5f"/>
+<text x="217.0" y="274.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="226" y="260" width="18" height="18" fill="#75aadb"/>
+<text x="235.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="244" y="260" width="18" height="18" fill="#fffef7"/>
+<text x="253.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="262" y="260" width="18" height="18" fill="#f2a900"/>
+<text x="271.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="280" y="260" width="18" height="18" fill="#fffef7"/>
+<text x="289.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="298" y="260" width="18" height="18" fill="#75aadb"/>
+<text x="307.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="316" y="260" width="18" height="18" fill="#1e3a5f"/>
+<text x="325.0" y="274.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="334" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="260" width="18" height="18" fill="#1e3a5f"/>
+<text x="379.0" y="274.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="388" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="260" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="260" width="18" height="18" fill="#1e3a5f"/>
+<text x="433.0" y="274.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="442" y="260" width="18" height="18" fill="#75aadb"/>
+<text x="451.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="460" y="260" width="18" height="18" fill="#fffef7"/>
+<text x="469.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="478" y="260" width="18" height="18" fill="#f2a900"/>
+<text x="487.0" y="274.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="46" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="55.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="64" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="73.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="82" y="278" width="18" height="18" fill="#fffef7"/>
+<text x="91.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="100" y="278" width="18" height="18" fill="#75aadb"/>
+<text x="109.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="118" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="127.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="136" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="145.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="154" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="163.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="172" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="181.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="190" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="199.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="208" y="278" width="18" height="18" fill="#75aadb"/>
+<text x="217.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="226" y="278" width="18" height="18" fill="#fffef7"/>
+<text x="235.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="244" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="253.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="262" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="271.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="280" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="289.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="298" y="278" width="18" height="18" fill="#fffef7"/>
+<text x="307.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="316" y="278" width="18" height="18" fill="#75aadb"/>
+<text x="325.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="334" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="343.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="352" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="361.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="370" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="379.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="388" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="397.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="406" y="278" width="18" height="18" fill="#1e3a5f"/>
+<text x="415.0" y="292.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="424" y="278" width="18" height="18" fill="#75aadb"/>
+<text x="433.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="442" y="278" width="18" height="18" fill="#fffef7"/>
+<text x="451.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="460" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="469.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="478" y="278" width="18" height="18" fill="#f2a900"/>
+<text x="487.0" y="292.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="46" y="296" width="18" height="18" fill="#f2a900"/>
+<text x="55.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="64" y="296" width="18" height="18" fill="#fffef7"/>
+<text x="73.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="82" y="296" width="18" height="18" fill="#75aadb"/>
+<text x="91.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="100" y="296" width="18" height="18" fill="#1e3a5f"/>
+<text x="109.0" y="310.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="118" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="296" width="18" height="18" fill="#1e3a5f"/>
+<text x="163.0" y="310.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="172" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="296" width="18" height="18" fill="#1e3a5f"/>
+<text x="217.0" y="310.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="226" y="296" width="18" height="18" fill="#75aadb"/>
+<text x="235.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="244" y="296" width="18" height="18" fill="#fffef7"/>
+<text x="253.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="262" y="296" width="18" height="18" fill="#f2a900"/>
+<text x="271.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="280" y="296" width="18" height="18" fill="#fffef7"/>
+<text x="289.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="298" y="296" width="18" height="18" fill="#75aadb"/>
+<text x="307.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="316" y="296" width="18" height="18" fill="#1e3a5f"/>
+<text x="325.0" y="310.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="334" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="296" width="18" height="18" fill="#1e3a5f"/>
+<text x="379.0" y="310.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="388" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="296" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="296" width="18" height="18" fill="#1e3a5f"/>
+<text x="433.0" y="310.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="442" y="296" width="18" height="18" fill="#75aadb"/>
+<text x="451.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="460" y="296" width="18" height="18" fill="#fffef7"/>
+<text x="469.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="478" y="296" width="18" height="18" fill="#f2a900"/>
+<text x="487.0" y="310.0" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<rect class="stitch" x="46" y="314" width="18" height="18" fill="#fffef7"/>
+<text x="55.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="64" y="314" width="18" height="18" fill="#75aadb"/>
+<text x="73.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="82" y="314" width="18" height="18" fill="#1e3a5f"/>
+<text x="91.0" y="328.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="100" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="109.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="118" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="163.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="172" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="217.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="226" y="314" width="18" height="18" fill="#1e3a5f"/>
+<text x="235.0" y="328.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="244" y="314" width="18" height="18" fill="#75aadb"/>
+<text x="253.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="262" y="314" width="18" height="18" fill="#fffef7"/>
+<text x="271.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="280" y="314" width="18" height="18" fill="#75aadb"/>
+<text x="289.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="298" y="314" width="18" height="18" fill="#1e3a5f"/>
+<text x="307.0" y="328.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="316" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="325.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="334" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="379.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="388" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="314" width="18" height="18" fill="#b7d3ea"/>
+<text x="433.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="442" y="314" width="18" height="18" fill="#1e3a5f"/>
+<text x="451.0" y="328.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="460" y="314" width="18" height="18" fill="#75aadb"/>
+<text x="469.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="478" y="314" width="18" height="18" fill="#fffef7"/>
+<text x="487.0" y="328.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="46" y="332" width="18" height="18" fill="#75aadb"/>
+<text x="55.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="64" y="332" width="18" height="18" fill="#1e3a5f"/>
+<text x="73.0" y="346.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="82" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="91.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="100" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="109.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="118" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="163.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="172" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="217.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="226" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="235.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="244" y="332" width="18" height="18" fill="#1e3a5f"/>
+<text x="253.0" y="346.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="262" y="332" width="18" height="18" fill="#75aadb"/>
+<text x="271.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="280" y="332" width="18" height="18" fill="#1e3a5f"/>
+<text x="289.0" y="346.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="298" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="307.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="316" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="325.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="334" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="379.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="388" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="433.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="442" y="332" width="18" height="18" fill="#b7d3ea"/>
+<text x="451.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="460" y="332" width="18" height="18" fill="#1e3a5f"/>
+<text x="469.0" y="346.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="478" y="332" width="18" height="18" fill="#75aadb"/>
+<text x="487.0" y="346.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="46" y="350" width="18" height="18" fill="#1e3a5f"/>
+<text x="55.0" y="364.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="64" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="73.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="82" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="91.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="100" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="109.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="118" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="127.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="136" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="145.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="154" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="163.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="172" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="181.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="190" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="199.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="208" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="217.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="226" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="235.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="244" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="253.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="262" y="350" width="18" height="18" fill="#1e3a5f"/>
+<text x="271.0" y="364.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="280" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="289.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="298" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="307.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="316" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="325.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="334" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="343.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="352" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="361.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="370" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="379.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="388" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="397.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="406" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="415.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="424" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="433.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="442" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="451.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="460" y="350" width="18" height="18" fill="#b7d3ea"/>
+<text x="469.0" y="364.0" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<rect class="stitch" x="478" y="350" width="18" height="18" fill="#1e3a5f"/>
+<text x="487.0" y="364.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="46" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="55.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="64" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="73.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="82" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="91.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="100" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="109.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="118" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="127.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="136" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="145.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="154" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="163.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="172" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="181.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="190" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="199.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="208" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="217.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="226" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="235.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="244" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="253.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="262" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="271.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="280" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="289.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="298" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="307.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="316" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="325.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="334" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="343.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="352" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="361.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="370" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="379.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="388" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="397.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="406" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="415.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="424" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="433.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="442" y="368" width="18" height="18" fill="#75aadb"/>
+<text x="451.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="460" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="469.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="478" y="368" width="18" height="18" fill="#fffef7"/>
+<text x="487.0" y="382.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="46" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="55.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="64" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="73.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="82" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="91.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="100" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="109.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="118" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="127.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="136" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="145.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="154" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="163.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="172" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="181.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="190" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="199.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="208" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="217.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="226" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="235.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="244" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="253.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="262" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="271.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="280" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="289.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="298" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="307.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="316" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="325.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="334" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="343.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="352" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="361.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="370" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="379.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="388" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="397.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="406" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="415.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="424" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="433.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="442" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="451.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="460" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="469.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="478" y="386" width="18" height="18" fill="#fffef7"/>
+<text x="487.0" y="400.0" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<rect class="stitch" x="46" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="55.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="64" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="73.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="82" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="91.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="100" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="109.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="118" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="127.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="136" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="145.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="154" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="163.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="172" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="181.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="190" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="199.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="208" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="217.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="226" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="235.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="244" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="253.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="262" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="271.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="280" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="289.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="298" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="307.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="316" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="325.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="334" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="343.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="352" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="361.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="370" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="379.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="388" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="397.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="406" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="415.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="424" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="433.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="442" y="404" width="18" height="18" fill="#75aadb"/>
+<text x="451.0" y="418.0" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<rect class="stitch" x="460" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="469.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<rect class="stitch" x="478" y="404" width="18" height="18" fill="#1e3a5f"/>
+<text x="487.0" y="418.0" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<line x1="46" y1="152" x2="46" y2="422" stroke="#333333" stroke-width="1.6"/>
+<line x1="64" y1="152" x2="64" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="82" y1="152" x2="82" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="100" y1="152" x2="100" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="118" y1="152" x2="118" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="136" y1="152" x2="136" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="154" y1="152" x2="154" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="172" y1="152" x2="172" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="190" y1="152" x2="190" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="208" y1="152" x2="208" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="226" y1="152" x2="226" y2="422" stroke="#333333" stroke-width="1.6"/>
+<text x="226" y="146" font-size="12" text-anchor="middle">10</text>
+<line x1="244" y1="152" x2="244" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="262" y1="152" x2="262" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="280" y1="152" x2="280" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="298" y1="152" x2="298" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="316" y1="152" x2="316" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="334" y1="152" x2="334" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="352" y1="152" x2="352" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="370" y1="152" x2="370" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="388" y1="152" x2="388" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="406" y1="152" x2="406" y2="422" stroke="#333333" stroke-width="1.6"/>
+<text x="406" y="146" font-size="12" text-anchor="middle">20</text>
+<line x1="424" y1="152" x2="424" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="442" y1="152" x2="442" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="460" y1="152" x2="460" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="478" y1="152" x2="478" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="496" y1="152" x2="496" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="152" x2="496" y2="152" stroke="#333333" stroke-width="1.6"/>
+<line x1="46" y1="170" x2="496" y2="170" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="188" x2="496" y2="188" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="206" x2="496" y2="206" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="224" x2="496" y2="224" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="242" x2="496" y2="242" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="260" x2="496" y2="260" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="278" x2="496" y2="278" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="296" x2="496" y2="296" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="314" x2="496" y2="314" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="332" x2="496" y2="332" stroke="#333333" stroke-width="1.6"/>
+<text x="38" y="336" font-size="12" text-anchor="end">10</text>
+<line x1="46" y1="350" x2="496" y2="350" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="368" x2="496" y2="368" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="386" x2="496" y2="386" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="404" x2="496" y2="404" stroke="#cccccc" stroke-width="0.5"/>
+<line x1="46" y1="422" x2="496" y2="422" stroke="#cccccc" stroke-width="0.5"/>
+<path d="M262.0 138 l9 10 l9 -10 z" fill="#c1272d"/>
+<path d="M32 278.0 l10 9 l-10 9 z" fill="#c1272d"/>
+<text x="30" y="464" font-size="17" font-weight="bold">Legend (DMC stranded cotton, 2 strands)</text>
+<rect x="30" y="467" width="18" height="18" fill="#b7d3ea" stroke="#888888"/>
+<text x="39" y="481" font-size="12" text-anchor="middle" fill="#111111">▽</text>
+<text x="56" y="481" font-size="13">DMC 800 - celeste, pale - 124 sts</text>
+<rect x="490" y="467" width="18" height="18" fill="#fffef7" stroke="#888888"/>
+<text x="499" y="481" font-size="12" text-anchor="middle" fill="#111111">○</text>
+<text x="516" y="481" font-size="13">DMC B5200 - warm white - 102 sts</text>
+<rect x="30" y="491" width="18" height="18" fill="#1e3a5f" stroke="#888888"/>
+<text x="39" y="505" font-size="12" text-anchor="middle" fill="#ffffff">■</text>
+<text x="56" y="505" font-size="13">DMC 823 - deep navy - 72 sts</text>
+<rect x="490" y="491" width="18" height="18" fill="#75aadb" stroke="#888888"/>
+<text x="499" y="505" font-size="12" text-anchor="middle" fill="#111111">▲</text>
+<text x="516" y="505" font-size="13">DMC 799 - celeste - 62 sts</text>
+<rect x="30" y="515" width="18" height="18" fill="#f2a900" stroke="#888888"/>
+<text x="39" y="529" font-size="12" text-anchor="middle" fill="#111111">★</text>
+<text x="56" y="529" font-size="13">DMC 972 - marigold - 15 sts</text>
+<text x="30" y="570" font-size="14">SPEC band depth is 5 cm (sash/apron) to 6 cm (hem): work each chart square as a</text>
+<text x="30" y="590" font-size="14">2 x 2 block of crosses on 14ct (or one cross per square on 7ct). Band then measures</text>
+<text x="30" y="610" font-size="14">5.4 cm deep, repeat 8.7 cm, central diamond about 3.3 cm wide (SPEC: 3 cm).</text>
+<text x="30" y="630" font-size="14">Mount on a 6 cm navy sash ground for the hem/sash version. Ground colour is stitched.</text>
+<text x="30" y="650" font-size="14">Repeat step is 24 chart squares: first/last columns identical, overlap the shared</text>
+<text x="30" y="670" font-size="14">column when tiling. Credit Mapuche/Ranquel guarda origin (SPEC).</text>
+</svg>
