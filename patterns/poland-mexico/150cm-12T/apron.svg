@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- poland-mexico apron size 150cm-12T: units are millimetres.
+     Print at 100% (actual size); calibration square = 50x50mm.
+     Seam allowance 10mm included; dashed line = stitch line. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="677.0mm" height="738.0mm"
+     viewBox="0 0 677.0 738.0"
+     data-dress="poland-mexico" data-piece="apron" data-size="150cm-12T"
+     data-cut-qty="1" data-fold="false"
+     data-fabric="accent" data-seam-allowance-mm="10"
+     data-cutting-width-mm="647.0" data-cutting-height-mm="620.0" data-net-width-mm="627.0" data-net-length-mm="600">
+  <style>
+    .cutting { fill: none; stroke: #000; stroke-width: 0.7; }
+    .stitch { fill: none; stroke: #c00; stroke-width: 0.4; stroke-dasharray: 4 3; }
+    .grain { fill: none; stroke: #06c; stroke-width: 0.5; }
+    .notch { fill: none; stroke: #000; stroke-width: 0.5; }
+    .mark { fill: none; stroke: #c00; stroke-width: 0.5; }
+    .fold { stroke: #090; stroke-width: 0.5; stroke-dasharray: 8 3 2 3; }
+    .cal { fill: none; stroke: #000; stroke-width: 0.5; }
+    .title { font: bold 9px sans-serif; }
+    .small { font: 7.5px sans-serif; }
+  </style>
+  <rect class="calibration" x="15" y="15" width="50" height="50" fill="none" stroke="#000" stroke-width="0.5"/>
+  <text x="15" y="74" class="small">50x50mm</text>
+  <text x="78" y="24" class="title">poland-mexico / apron / size 150cm-12T (height 150cm)</text><text x="78" y="35" class="small">cut 1  |  fabric: organic cotton poplin (accent fabric: sash/apron)</text><text x="78" y="46" class="small">seam allowance 10mm included (dashed = stitch line)</text><text x="78" y="57" class="small">cutting size 64.7 x 62.0 cm</text><text x="78" y="68" class="small">gather top edge to apron tie band front section</text><text x="78" y="79" class="small">hem sides/bottom before attaching band</text><text x="78" y="90" class="small">PRINT AT 100% - do not fit to page. Square must measure 50x50mm.</text>
+  <path class="cutting" d="M15.0,103.0 L662.0,103.0 L662.0,653.0 C662.0,702.0 641.0,723.0 592.0,723.0 L85.0,723.0 C36.0,723.0 15.0,702.0 15.0,653.0 Z"/>
+  <path class="stitch" d="M25.0,113.0 L652.0,113.0 L652.0,653.0 C652.0,695.0 634.0,713.0 592.0,713.0 L85.0,713.0 C43.0,713.0 25.0,695.0 25.0,653.0 Z"/>
+  <line x1="338.5" y1="283.0" x2="338.5" y2="543.0" class="grain"/><path d="M334.5,292.0 L338.5,283.0 L342.5,292.0" class="grain"/><path d="M334.5,534.0 L338.5,543.0 L342.5,534.0" class="grain"/><path d="M334.5,113.0 L338.5,120.0 L342.5,113.0" class="notch"/><path d="M334.5,713.0 L338.5,720.0 L342.5,713.0" class="notch"/>
+</svg>

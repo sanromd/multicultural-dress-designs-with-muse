@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- three-homelands vest-back size 150cm-12T: units are millimetres.
+     Print at 100% (actual size); calibration square = 50x50mm.
+     Seam allowance 10mm included; dashed line = stitch line. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="340.0mm" height="492.0mm"
+     viewBox="0 0 340.0 492.0"
+     data-dress="three-homelands" data-piece="vest-back" data-size="150cm-12T"
+     data-cut-qty="1" data-fold="true"
+     data-fabric="vest" data-seam-allowance-mm="10"
+     data-cutting-width-mm="225.1" data-cutting-height-mm="374.0" data-net-width-mm="215.0" data-net-length-mm="360">
+  <style>
+    .cutting { fill: none; stroke: #000; stroke-width: 0.7; }
+    .stitch { fill: none; stroke: #c00; stroke-width: 0.4; stroke-dasharray: 4 3; }
+    .grain { fill: none; stroke: #06c; stroke-width: 0.5; }
+    .notch { fill: none; stroke: #000; stroke-width: 0.5; }
+    .mark { fill: none; stroke: #c00; stroke-width: 0.5; }
+    .fold { stroke: #090; stroke-width: 0.5; stroke-dasharray: 8 3 2 3; }
+    .cal { fill: none; stroke: #000; stroke-width: 0.5; }
+    .title { font: bold 9px sans-serif; }
+    .small { font: 7.5px sans-serif; }
+  </style>
+  <rect class="calibration" x="15" y="15" width="50" height="50" fill="none" stroke="#000" stroke-width="0.5"/>
+  <text x="15" y="74" class="small">50x50mm</text>
+  <text x="78" y="24" class="title">three-homelands / vest-back / size 150cm-12T (height 150cm)</text><text x="78" y="35" class="small">cut 1 on fold  |  fabric: organic cotton twill or cotton velveteen (vest fabric)</text><text x="78" y="46" class="small">seam allowance 10mm included (dashed = stitch line)</text><text x="78" y="57" class="small">cutting size 22.5 x 37.4 cm</text><text x="78" y="68" class="small">centre back = fold</text><text x="78" y="79" class="small">soft vest, no boning</text><text x="78" y="90" class="small">PRINT AT 100% - do not fit to page. Square must measure 50x50mm.</text>
+  <path class="cutting" d="M15.0,168.0 C56.4,168.0 79.0,107.0 88.0,103.0 L136.0,138.0 C121.0,223.5 226.0,278.0 240.0,302.0 C242.0,389.5 210.0,453.0 210.0,477.0 L15.0,477.0 Z"/>
+  <path class="stitch" d="M15.0,175.0 C56.4,175.0 79.0,117.0 84.0,113.0 L129.0,145.0 C121.0,223.5 216.0,278.0 230.0,302.0 C232.0,384.5 200.0,443.0 200.0,467.0 L15.0,467.0 Z"/>
+  <line x1="15.0" y1="113.0" x2="15.0" y2="467.0" class="fold"/><text x="19.0" y="290.0" class="small" transform="rotate(-90 19.0 290.0)" text-anchor="middle">FOLD</text><line x1="122.5" y1="187.1" x2="122.5" y2="392.9" class="grain"/><path d="M118.5,196.1 L122.5,187.1 L126.5,196.1" class="grain"/><path d="M118.5,383.9 L122.5,392.9 L126.5,383.9" class="grain"/><path d="M226.0,302.0 L230.0,309.0 L234.0,302.0" class="notch"/>
+</svg>

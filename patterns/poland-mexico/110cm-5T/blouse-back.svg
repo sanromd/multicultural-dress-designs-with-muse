@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- poland-mexico blouse-back size 110cm-5T: units are millimetres.
+     Print at 100% (actual size); calibration square = 50x50mm.
+     Seam allowance 10mm included; dashed line = stitch line. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="340.0mm" height="413.0mm"
+     viewBox="0 0 340.0 413.0"
+     data-dress="poland-mexico" data-piece="blouse-back" data-size="110cm-5T"
+     data-cut-qty="2" data-fold="false"
+     data-fabric="blouse" data-seam-allowance-mm="10"
+     data-cutting-width-mm="190.0" data-cutting-height-mm="295.0" data-net-width-mm="165.0" data-net-length-mm="280">
+  <style>
+    .cutting { fill: none; stroke: #000; stroke-width: 0.7; }
+    .stitch { fill: none; stroke: #c00; stroke-width: 0.4; stroke-dasharray: 4 3; }
+    .grain { fill: none; stroke: #06c; stroke-width: 0.5; }
+    .notch { fill: none; stroke: #000; stroke-width: 0.5; }
+    .mark { fill: none; stroke: #c00; stroke-width: 0.5; }
+    .fold { stroke: #090; stroke-width: 0.5; stroke-dasharray: 8 3 2 3; }
+    .cal { fill: none; stroke: #000; stroke-width: 0.5; }
+    .title { font: bold 9px sans-serif; }
+    .small { font: 7.5px sans-serif; }
+  </style>
+  <rect class="calibration" x="15" y="15" width="50" height="50" fill="none" stroke="#000" stroke-width="0.5"/>
+  <text x="15" y="74" class="small">50x50mm</text>
+  <text x="78" y="24" class="title">poland-mexico / blouse-back / size 110cm-5T (height 110cm)</text><text x="78" y="35" class="small">cut 2 (mirrored pair)  |  fabric: organic cotton voile/lawn (blouse fabric)</text><text x="78" y="46" class="small">seam allowance 10mm included (dashed = stitch line)</text><text x="78" y="57" class="small">cutting size 19.0 x 29.5 cm</text><text x="78" y="68" class="small">chest ease +8cm; hem 3cm below waist</text><text x="78" y="79" class="small">centre back button opening</text><text x="78" y="90" class="small">PRINT AT 100% - do not fit to page. Square must measure 50x50mm.</text>
+  <path class="cutting" d="M15.0,118.0 C39.8,121.0 65.0,106.0 74.0,103.0 L162.0,126.0 C143.0,182.5 182.0,215.0 200.0,243.0 C202.0,320.5 205.0,368.0 205.0,398.0 L15.0,398.0 Z"/>
+  <path class="stitch" d="M25.0,128.0 C49.8,128.0 65.0,116.0 70.0,113.0 L155.0,133.0 C143.0,182.5 172.0,215.0 190.0,243.0 C192.0,315.5 195.0,358.0 195.0,388.0 L25.0,388.0 Z"/>
+  <line x1="110.0" y1="169.4" x2="110.0" y2="331.6" class="grain"/><path d="M106.0,178.4 L110.0,169.4 L114.0,178.4" class="grain"/><path d="M106.0,322.6 L110.0,331.6 L114.0,322.6" class="grain"/><path d="M186.0,243.0 L190.0,250.0 L194.0,243.0" class="notch"/><circle cx="37.0" cy="153.0" r="3" class="mark"/><circle cx="37.0" cy="219.7" r="3" class="mark"/><circle cx="37.0" cy="286.3" r="3" class="mark"/><circle cx="37.0" cy="353.0" r="3" class="mark"/>
+</svg>

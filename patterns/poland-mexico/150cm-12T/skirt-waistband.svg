@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- poland-mexico skirt-waistband size 150cm-12T: units are millimetres.
+     Print at 100% (actual size); calibration square = 50x50mm.
+     Seam allowance 10mm included; dashed line = stitch line. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="790.0mm" height="198.0mm"
+     viewBox="0 0 790.0 198.0"
+     data-dress="poland-mexico" data-piece="skirt-waistband" data-size="150cm-12T"
+     data-cut-qty="1" data-fold="false"
+     data-fabric="skirt" data-seam-allowance-mm="10"
+     data-cutting-width-mm="760.0" data-cutting-height-mm="80.0" data-net-width-mm="740" data-net-length-mm="60">
+  <style>
+    .cutting { fill: none; stroke: #000; stroke-width: 0.7; }
+    .stitch { fill: none; stroke: #c00; stroke-width: 0.4; stroke-dasharray: 4 3; }
+    .grain { fill: none; stroke: #06c; stroke-width: 0.5; }
+    .notch { fill: none; stroke: #000; stroke-width: 0.5; }
+    .mark { fill: none; stroke: #c00; stroke-width: 0.5; }
+    .fold { stroke: #090; stroke-width: 0.5; stroke-dasharray: 8 3 2 3; }
+    .cal { fill: none; stroke: #000; stroke-width: 0.5; }
+    .title { font: bold 9px sans-serif; }
+    .small { font: 7.5px sans-serif; }
+  </style>
+  <rect class="calibration" x="15" y="15" width="50" height="50" fill="none" stroke="#000" stroke-width="0.5"/>
+  <text x="15" y="74" class="small">50x50mm</text>
+  <text x="78" y="24" class="title">poland-mexico / skirt-waistband / size 150cm-12T (height 150cm)</text><text x="78" y="35" class="small">cut 1  |  fabric: organic cotton poplin/lawn (skirt fabric)</text><text x="78" y="46" class="small">seam allowance 10mm included (dashed = stitch line)</text><text x="78" y="57" class="small">cutting size 76.0 x 8.0 cm</text><text x="78" y="68" class="small">fold lengthwise; button/buttonhole or hook at overlap</text><text x="78" y="79" class="small">finished width approx 30mm</text><text x="78" y="90" class="small">PRINT AT 100% - do not fit to page. Square must measure 50x50mm.</text>
+  <path class="cutting" d="M15.0,103.0 L775.0,103.0 L775.0,183.0 L15.0,183.0 Z"/>
+  <path class="stitch" d="M25.0,113.0 L765.0,113.0 L765.0,173.0 L25.0,173.0 Z"/>
+  <line x1="235.0" y1="143.0" x2="555.0" y2="143.0" class="grain"/><path d="M244.0,139.0 L235.0,143.0 L244.0,147.0" class="grain"/><path d="M546.0,139.0 L555.0,143.0 L546.0,147.0" class="grain"/><path d="M391.0,113.0 L395.0,120.0 L399.0,113.0" class="notch"/><path d="M391.0,173.0 L395.0,180.0 L399.0,173.0" class="notch"/>
+</svg>

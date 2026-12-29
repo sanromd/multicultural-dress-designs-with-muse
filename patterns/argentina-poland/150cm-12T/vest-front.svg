@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- argentina-poland vest-front size 150cm-12T: units are millimetres.
+     Print at 100% (actual size); calibration square = 50x50mm.
+     Seam allowance 10mm included; dashed line = stitch line. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="340.0mm" height="492.0mm"
+     viewBox="0 0 340.0 492.0"
+     data-dress="argentina-poland" data-piece="vest-front" data-size="150cm-12T"
+     data-cut-qty="2" data-fold="false"
+     data-fabric="vest" data-seam-allowance-mm="10"
+     data-cutting-width-mm="235.1" data-cutting-height-mm="374.0" data-net-width-mm="215.0" data-net-length-mm="360">
+  <style>
+    .cutting { fill: none; stroke: #000; stroke-width: 0.7; }
+    .stitch { fill: none; stroke: #c00; stroke-width: 0.4; stroke-dasharray: 4 3; }
+    .grain { fill: none; stroke: #06c; stroke-width: 0.5; }
+    .notch { fill: none; stroke: #000; stroke-width: 0.5; }
+    .mark { fill: none; stroke: #c00; stroke-width: 0.5; }
+    .fold { stroke: #090; stroke-width: 0.5; stroke-dasharray: 8 3 2 3; }
+    .cal { fill: none; stroke: #000; stroke-width: 0.5; }
+    .title { font: bold 9px sans-serif; }
+    .small { font: 7.5px sans-serif; }
+  </style>
+  <rect class="calibration" x="15" y="15" width="50" height="50" fill="none" stroke="#000" stroke-width="0.5"/>
+  <text x="15" y="74" class="small">50x50mm</text>
+  <text x="78" y="24" class="title">argentina-poland / vest-front / size 150cm-12T (height 150cm)</text><text x="78" y="35" class="small">cut 2 (mirrored pair)  |  fabric: organic cotton twill or cotton velveteen (vest fabric)</text><text x="78" y="46" class="small">seam allowance 10mm included (dashed = stitch line)</text><text x="78" y="57" class="small">cutting size 23.5 x 37.4 cm</text><text x="78" y="68" class="small">soft lacing eyelets marked; no boning</text><text x="78" y="79" class="small">leave 15-25mm lacing gap at centre front</text><text x="78" y="90" class="small">PRINT AT 100% - do not fit to page. Square must measure 50x50mm.</text>
+  <path class="cutting" d="M15.0,228.0 C59.4,228.0 94.0,107.0 103.0,103.0 L151.0,138.0 C136.0,223.5 236.0,278.0 250.0,302.0 C252.0,389.5 220.0,453.0 220.0,477.0 L15.0,477.0 Z"/>
+  <path class="stitch" d="M25.0,235.0 C69.4,235.0 94.0,117.0 99.0,113.0 L144.0,145.0 C136.0,223.5 226.0,278.0 240.0,302.0 C242.0,384.5 210.0,443.0 210.0,467.0 L25.0,467.0 Z"/>
+  <line x1="132.5" y1="187.1" x2="132.5" y2="392.9" class="grain"/><path d="M128.5,196.1 L132.5,187.1 L136.5,196.1" class="grain"/><path d="M128.5,383.9 L132.5,392.9 L136.5,383.9" class="grain"/><path d="M236.0,302.0 L240.0,309.0 L244.0,302.0" class="notch"/><circle cx="39.0" cy="162.0" r="2.5" class="mark"/><circle cx="39.0" cy="228.2" r="2.5" class="mark"/><circle cx="39.0" cy="294.5" r="2.5" class="mark"/><circle cx="39.0" cy="360.8" r="2.5" class="mark"/><circle cx="39.0" cy="427.0" r="2.5" class="mark"/>
+</svg>

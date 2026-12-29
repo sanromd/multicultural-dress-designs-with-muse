@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- argentina-mexico skirt-tier2 size 150cm-12T: units are millimetres.
+     Print at 100% (actual size); calibration square = 50x50mm.
+     Seam allowance 10mm included; dashed line = stitch line. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1000.4mm" height="355.8mm"
+     viewBox="0 0 1000.4 355.8"
+     data-dress="argentina-mexico" data-piece="skirt-tier2" data-size="150cm-12T"
+     data-cut-qty="2" data-fold="false"
+     data-fabric="skirt" data-seam-allowance-mm="10"
+     data-cutting-width-mm="970.4" data-cutting-height-mm="237.8" data-net-width-mm="950.4" data-net-length-mm="217.8" data-tier-total-width-mm="1900.8" data-panels="2" data-gather-ratio="1.6" data-tier-index="2" data-tier-count="3">
+  <style>
+    .cutting { fill: none; stroke: #000; stroke-width: 0.7; }
+    .stitch { fill: none; stroke: #c00; stroke-width: 0.4; stroke-dasharray: 4 3; }
+    .grain { fill: none; stroke: #06c; stroke-width: 0.5; }
+    .notch { fill: none; stroke: #000; stroke-width: 0.5; }
+    .mark { fill: none; stroke: #c00; stroke-width: 0.5; }
+    .fold { stroke: #090; stroke-width: 0.5; stroke-dasharray: 8 3 2 3; }
+    .cal { fill: none; stroke: #000; stroke-width: 0.5; }
+    .title { font: bold 9px sans-serif; }
+    .small { font: 7.5px sans-serif; }
+  </style>
+  <rect class="calibration" x="15" y="15" width="50" height="50" fill="none" stroke="#000" stroke-width="0.5"/>
+  <text x="15" y="74" class="small">50x50mm</text>
+  <text x="78" y="24" class="title">argentina-mexico / skirt-tier2 / size 150cm-12T (height 150cm)</text><text x="78" y="35" class="small">cut 2 panel(s)  |  fabric: organic cotton poplin/lawn (skirt fabric)</text><text x="78" y="46" class="small">seam allowance 10mm included (dashed = stitch line)</text><text x="78" y="57" class="small">cutting size 97.0 x 23.8 cm</text><text x="78" y="68" class="small">tier total width 190.1cm = waist x2.88</text><text x="78" y="79" class="small">gather ratio at top edge x1.60</text><text x="78" y="90" class="small">net length 21.8cm of 66cm skirt</text><text x="78" y="101" class="small">PRINT AT 100% - do not fit to page. Square must measure 50x50mm.</text>
+  <path class="cutting" d="M15.0,103.0 L985.4,103.0 L985.4,340.8 L15.0,340.8 Z"/>
+  <path class="stitch" d="M25.0,113.0 L975.4,113.0 L975.4,330.8 L25.0,330.8 Z"/>
+  <line x1="500.2" y1="156.5" x2="500.2" y2="287.3" class="grain"/><path d="M496.2,165.5 L500.2,156.5 L504.2,165.5" class="grain"/><path d="M496.2,278.3 L500.2,287.3 L504.2,278.3" class="grain"/><path d="M496.2,113.0 L500.2,120.0 L504.2,113.0" class="notch"/><path d="M496.2,330.8 L500.2,337.8 L504.2,330.8" class="notch"/>
+</svg>
